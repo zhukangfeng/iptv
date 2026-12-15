@@ -1,0 +1,276 @@
+{
+  "cn": {
+    "CCTVPlus1.cn@SD": [
+      "cd-live-stream.news.cctvplus.com",
+      "CCTV+资讯一"
+    ],
+    "CCTVPlus2.cn@SD": [
+      "cd-live-stream.news.cctvplus.com",
+      "CCTV+资讯二"
+    ],
+    "GuangzhouTV.cn@SD": [
+      "tencentplaybusiness.gztv.com",
+      "广州综合"
+    ],
+    "HarbinComprehensiveNewsChannel.cn@SD": [
+      "stream.hrbtv.net",
+      "哈尔滨新闻综合"
+    ],
+    "HarbinMovieChannel.cn@SD": [
+      "stream.hrbtv.net",
+      "哈尔滨影视"
+    ],
+    "HebeiTV.cn@SD": [
+      "event.pull.hebtv.com",
+      "河北卫视"
+    ],
+    "JiangxiChildrensChannel.cn@SD": [
+      "play-live-hls.jxtvcn.com.cn",
+      "江西少儿"
+    ],
+    "JiangxiCityChannel.cn@SD": [
+      "play-live-hls.jxtvcn.com.cn",
+      "江西都市"
+    ],
+    "JiangxiEconomyLifeChannel.cn@SD": [
+      "play-live-hls.jxtvcn.com.cn",
+      "江西经济生活"
+    ],
+    "JiangxiMovieChannel.cn@SD": [
+      "play-live-hls.jxtvcn.com.cn",
+      "江西影视"
+    ],
+    "JiangxiPublicAgricultureChannel.cn@SD": [
+      "play-live-hls.jxtvcn.com.cn",
+      "江西公共农业"
+    ],
+    "JilinCityChannel.cn@SD": [
+      "lsfb.avap.jilintv.cn",
+      "吉林都市"
+    ],
+    "JilinLifestyleChannel.cn@SD": [
+      "lsfb.avap.jilintv.cn",
+      "吉林生活"
+    ],
+    "JilinMovieChannel.cn@SD": [
+      "lsfb.avap.jilintv.cn",
+      "吉林影视"
+    ],
+    "JilinRuralChannel.cn@SD": [
+      "lsfb.avap.jilintv.cn",
+      "吉林乡村"
+    ],
+    "JingmenComprehensiveNewsChannel.cn@SD": [
+      "stream.jmtv.com.cn",
+      "荆门新闻综合"
+    ],
+    "LanzhouComprehensiveNewsChannel.cn@SD": [
+      "liveplus.lzr.com.cn",
+      "兰州新闻综合"
+    ],
+    "LanzhouCultureTourismChannel.cn@SD": [
+      "liveplus.lzr.com.cn",
+      "兰州文旅"
+    ],
+    "NanchangNewsGeneralistChannel.cn@SD": [
+      "play-live-hls.jxtvcn.com.cn",
+      "南昌新闻综合"
+    ],
+    "ShenzhenSatelliteTV.cn@SD": [
+      "livepull-tcms.sztv.com.cn",
+      "深圳卫视"
+    ],
+    "XizangTVTibetan.cn@SD": [
+      "live.vtibet.cn",
+      "西藏藏语卫视"
+    ],
+    "YanbianCineseComprehensiveChannel.cn@SD": [
+      "srs.iybtv.cn",
+      "延边汉语综合"
+    ],
+    "YichangSanxiaGeneralChannel.cn@SD": [
+      "liveplay.ycrmt.cn",
+      "宜昌三峡综合"
+    ],
+    "YichangSanxiaTravelLifeChannel.cn@SD": [
+      "liveplay.ycrmt.cn",
+      "宜昌文旅"
+    ],
+    "YunnanSatelliteTV.cn@SD": [
+      "hwapi.yunshicloud.com",
+      "云南卫视"
+    ],
+    "ZhejiangInternationalChannel.cn@SD": [
+      "ali-m-l.cztv.com",
+      "浙江国际"
+    ]
+  },
+  "tw": {
+    "BeautifulLifeTV.tw@SD": [
+      "5ddce30eb4b55.streamlock.net",
+      "人間衛視"
+    ],
+    "CGNTVChinese.tw@SD": [
+      "d3e05csss9c272.cloudfront.net",
+      "CGNTV 中文"
+    ],
+    "DaAi1.tw@SD": [
+      "pulltv1.wanfudaluye.com",
+      "大愛電視"
+    ],
+    "DaAi2.tw@SD": [
+      "pulltv2.wanfudaluye.com",
+      "大愛二台"
+    ],
+    "Good2.tw@SD": [
+      "live.streamingfast.net",
+      "好消息2台"
+    ],
+    "GoodTV.tw@SD": [
+      "live.streamingfast.net",
+      "好消息"
+    ],
+    "NTDTVAsiaPacific.us@SD": [
+      "live.ntdtv.com",
+      "新唐人亞太台"
+    ],
+    "TaiwanIndigenousTV.tw@SD": [
+      "streamipcfapp.akamaized.net",
+      "原住民族電視台"
+    ]
+  },
+  "jp": {
+    "CGNTVJapan.jp@SD": [
+      "d2p4mrcwl6ly4.cloudfront.net",
+      "CGNTV Japan"
+    ],
+    "QVC.jp@SD": [
+      "d1flvb4iqlercm.cloudfront.net",
+      "QVC"
+    ],
+    "ShopChannel.jp@SD": [
+      "stream3.shopch.jp",
+      "Shop Channel"
+    ],
+    "Weathernews.jp@SD": [
+      "rch01e-alive-hls.akamaized.net",
+      "Weathernews"
+    ]
+  },
+  "sg": {
+    "CNA.sg@SD": [
+      "d2e1asnsl7br7b.cloudfront.net",
+      "CNA"
+    ],
+    "CNAOriginals.sg@SD": [
+      "amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv",
+      "CNA Originals"
+    ],
+    "Suria.sg@SD": [
+      "d11h6a6nhl9kj9.cloudfront.net",
+      "Suria"
+    ]
+  },
+  "hk": {
+    "HongKongInternationalBusinessChannel.hk@SD": [
+      "hoytv-live-stream.hoy.tv",
+      "香港國際財經台"
+    ],
+    "HOYInfotainment.hk@HD": [
+      "hoytv-live-stream.hoy.tv",
+      "HOY 資訊台"
+    ],
+    "HOYTV.hk@SD": [
+      "hoytv-live-stream.hoy.tv",
+      "HOY TV"
+    ],
+    "RTHKTV31.hk@SD": [
+      "rthktv31-live.akamaized.net",
+      "港台电视31"
+    ],
+    "RTHKTV32.hk@SD": [
+      "rthktv32-live.akamaized.net",
+      "港台电视32"
+    ],
+    "RTHKTV33.hk@SD": [
+      "rthktv33-live.akamaized.net",
+      "港台电视33"
+    ],
+    "RTHKTV34.hk@SD": [
+      "rthktv34-live.akamaized.net",
+      "港台电视34"
+    ],
+    "RTHKTV35.hk@HD": [
+      "rthktv35-live.akamaized.net",
+      "港台电视35"
+    ]
+  },
+  "my": {
+    "BeritaRTM.my@SD": [
+      "d25tgymtnqzu8s.cloudfront.net",
+      "Berita RTM"
+    ],
+    "Okey.my@SD": [
+      "d25tgymtnqzu8s.cloudfront.net",
+      "Okey"
+    ],
+    "TV2.my@SD": [
+      "d25tgymtnqzu8s.cloudfront.net",
+      "TV2"
+    ]
+  },
+  "kr": {
+    "EBS1TV.kr@SD": [
+      "ebsonair.ebs.co.kr",
+      "EBS 1TV"
+    ],
+    "EBS2TV.kr@SD": [
+      "ebsonair.ebs.co.kr",
+      "EBS 2TV"
+    ],
+    "EBSEnglish.kr@SD": [
+      "ebsonair.ebs.co.kr",
+      "EBS English"
+    ],
+    "EBSKids.kr@SD": [
+      "ebsonair.ebs.co.kr",
+      "EBS Kids"
+    ],
+    "EBSPlus1.kr@SD": [
+      "ebsonair.ebs.co.kr",
+      "EBS Plus 1"
+    ],
+    "EBSPlus2.kr@SD": [
+      "ebsonair.ebs.co.kr",
+      "EBS Plus 2"
+    ],
+    "HLAJDTV.kr@SD": [
+      "wowza.jejumbc.com",
+      "HLAJ-DTV"
+    ],
+    "HLANDTV.kr@SD": [
+      "stream.chmbc.co.kr",
+      "HLAN-DTV"
+    ],
+    "HLDGDTV.kr@SD": [
+      "stream1.knn.co.kr",
+      "HLDG-DTV"
+    ],
+    "HLDHDTV.kr@SD": [
+      "vod.ikbc.co.kr",
+      "HLDH-DTV"
+    ],
+    "HLDPDTV.kr@SD": [
+      "stream.ubc.co.kr",
+      "HLDP-DTV"
+    ],
+    "HLKUDTV.kr@SD": [
+      "stream.bsmbc.com",
+      "HLKU-DTV"
+    ],
+    "HLQSDTV.kr@SD": [
+      "vod.obs.co.kr",
+      "HLQS-DTV"
+    ]
+  }
+}

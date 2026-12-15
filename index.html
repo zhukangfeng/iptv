@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲电视 · IPTV 订阅</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f6fa;--paper:white;--line:#dde4ec;--ink:#122842;--soft:#566780;--accent:#006d60}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1420;--paper:#132236;--line:#293a50;--ink:#f1f6fe;--soft:#acbbcf;--accent:#74edce}}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,sans-serif;margin:auto;padding:32px 5vw;max-width:1100px}
+header,section,article,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.row{justify-content:space-between}header{margin-bottom:24px;font-weight:bold;letter-spacing:2px}
+small,p,summary{color:var(--soft);font-size:14px;letter-spacing:0;font-weight:400}a{color:var(--accent);text-decoration:none}h1{font-size:clamp(27px,5vw,44px);margin:6px 0}
+section{background:linear-gradient(115deg,#102542,#144968);color:white;padding:clamp(18px,4vw,40px);border-radius:20px;justify-content:space-between}section p,section small{color:#c6e1ee}section a{color:#8ff4d6}
+#qr{width:132px;border-radius:10px;background:white}nav{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}
+button,input,select{font:inherit;color:inherit;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:8px 14px;max-width:100%}button,select,summary{cursor:pointer}
+button:hover,button.active{background:#007568;border-color:#007568;color:white}section button,section select{background:white;color:#123}
+#link{width:100%;background:#09223e;border-color:#43627c;color:white;margin:8px 0 12px}#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:10px;margin:15px 0}
+article,details{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px}article small{display:block;font-size:12px}article img{object-fit:contain;background:#fff;border-radius:7px;padding:4px}strong{color:var(--accent)}footer{margin:26px 0}
+</style>
+<header><span>◉　亚洲电视</span><small id="stamp">正在获取频道…</small></header>
+<section>
+<div style="flex:1;min-width:min(100%,290px)">
+<small>IPTV　 /　每日更新</small><h1 id="heading">订阅频道</h1>
+<div id="stats"></div>
+<input id="link" readonly aria-label="订阅地址" onclick="this.select()">
+<div class="row" style="justify-content:flex-start">
+<select id="format" aria-label="文件格式"><option value="m3u">M3U</option><option value="txt">TXT</option></select>
+<button id="copy">复制订阅地址</button><a id="download" download>下载 ↓</a>
+<a href="epg.xml">节目单 XML</a></div></div>
+<img id="qr" alt="订阅二维码"></section>
+<nav id="tabs"></nav>
+<div class="row"><b id="count"></b><input type="search" id="search" placeholder="搜索频道或地区" aria-label="搜索频道或地区"></div>
+<p>“检测通过”表示更新时能读取 HLS 清单。部分频道有地区或时段限制，请以播放器实测为准。搜索仅筛选下方列表。</p>
+<div id="list"></div>
+<details><summary>近期更新记录</summary><div id="history"></div></details>
+<footer><small>频道目录来自 <a href="https://github.com/iptv-org/iptv">iptv-org</a> 和 CGTN，节目数据来自 <a href="https://epg.pw/">epg.pw</a>。播放器直连源站，请遵守当地规定和源站条款。<a href="https://github.com/zhukangfeng/iptv">GitHub ↗</a></small></footer>
+<script>
+const el=id=>document.getElementById(id)
+async function init(){
+ const [data,hist]=await Promise.all(['data','history'].map(x=>fetch(x+'.json').then(r=>r.json())))
+ const labels={all:'全部频道',checked:'检测通过',...data.regions,cctv:'CCTV+ 与 CGTN',weishi:'卫视'}
+ el('stamp').textContent=hist[0].time+' 更新 · 北京时间'
+ for(const h of hist){
+  const p=document.createElement('p')
+  p.textContent=h.time+'　共 '+h.total+' 台　检测通过 '+h.checked+' 台　节目单 '+h.guides+' 台'
+  el('history').append(p)
+ }
+ let key='all'
+ for(const [id,label] of Object.entries(labels)){
+  const b=document.createElement('button')
+  b.textContent=label+' '+data.groups[id].length
+  b.dataset.id=id
+  b.onclick=()=>{key=id;el('search').value='';render()}
+  el('tabs').append(b)
+ }
+ function render(){
+  for(const b of el('tabs').children)b.classList.toggle('active',b.dataset.id===key)
+  const file=key+'.'+el('format').value
+  el('link').value=new URL(file,location.href).href
+  el('download').href=file
+  el('qr').src=file+'.svg'
+  el('heading').textContent=labels[key]
+  const group=data.channels.filter(c=>data.groups[key].includes(c.id))
+  el('stats').textContent=group.length+' 个频道　'+group.filter(c=>c.ok).length+' 个检测通过　'+group.filter(c=>c.epg).length+' 个有节目单'
+  const results=group.filter(c=>(c.name+data.regions[c.region]+c.id).toLowerCase().includes(el('search').value.trim().toLowerCase()))
+  el('count').textContent='频道预览 · '+results.length
+  el('list').replaceChildren()
+  for(const c of results){
+   const a=document.createElement('article'),img=new Image(48,48),div=document.createElement('div'),s=document.createElement('small')
+   img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';img.onerror=()=>img.remove()
+   if(c.logo){img.src=c.logo;a.append(img)}
+   div.textContent=c.name
+   s.textContent=data.regions[c.region]+' · '+(c.ok?'检测通过':'待本地试播')+(c.epg?' · EPG':'')
+   div.append(s);a.append(div);el('list').append(a)
+  }
+ }
+ el('search').oninput=el('format').onchange=render
+ el('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText(el('link').value);el('copy').textContent='已复制'}
+  catch{el('link').select();el('copy').textContent='请手动复制'}
+  setTimeout(()=>el('copy').textContent='复制订阅地址',1800)
+ }
+ render()
+}
+init().catch(()=>el('stamp').textContent='加载失败，请刷新页面')
+</script>
+</html>
